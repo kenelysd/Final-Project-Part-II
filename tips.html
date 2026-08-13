@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Travel Tips | KenelysDR</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<nav>
+  <a class="logo" href="index.html">Kenelys<span>DR</span></a>
+  <ul class="navlinks">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="destinations.html">Destinations</a></li>
+    <li><a href="culture.html">Culture &amp; Food</a></li>
+    <li><a class="active" href="tips.html">Travel Tips</a></li>
+    <li><a href="contact.html">Plan Your Trip</a></li>
+  </ul>
+  <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<div class="page-header">
+  <div class="eyebrow">Before you book</div>
+  <h1>Plan Your Trip</h1>
+  <p>The practical stuff: best time to visit, entry requirements, money, getting around, and staying safe, based on what I've learned living here.</p>
+</div>
+
+<div class="info-cards">
+  <div class="info-card">
+    <div class="icon">☀️</div>
+    <h3>Best Time to Visit</h3>
+    <p>I always recommend December–April. It's the driest, most temperate stretch. Hurricane season runs June–November, with peak risk August–October.</p>
+  </div>
+  <div class="info-card">
+    <div class="icon">🛂</div>
+    <h3>Entry Requirements</h3>
+    <p>A valid passport is required. Most visitors (including U.S. citizens) do not need a separate tourist visa for short stays, but check current requirements before booking.</p>
+  </div>
+  <div class="info-card">
+    <div class="icon">💵</div>
+    <h3>Money &amp; Currency</h3>
+    <p>The Dominican peso (DOP) is the local currency, though U.S. dollars are widely accepted in tourist areas. Cards are common in resorts; cash is more useful elsewhere.</p>
+  </div>
+</div>
+<div class="info-cards" style="grid-template-columns:repeat(2,1fr);">
+  <div class="info-card">
+    <div class="icon">🚕</div>
+    <h3>Getting Around</h3>
+    <p>I usually suggest taxis and resort shuttles for visitors. They're the easiest option. Renting a car gives more freedom, but only if you're comfortable with local driving conditions.</p>
+  </div>
+  <div class="info-card">
+    <div class="icon">🛡️</div>
+    <h3>Safety Tips</h3>
+    <p>Exercise the same street-smart precautions you would in any unfamiliar city: avoid displaying valuables, stay aware in crowded areas, and check current government travel advisories before you go.</p>
+  </div>
+</div>
+
+<!-- Budget widget: calls estimateTripBudget() in script.js on submit -->
+<section class="widget-section">
+  <div class="widget-card">
+    <h3>Trip Budget Estimator</h3>
+    <p class="widget-note">Tell me how many days you're staying and the style of trip you want, and I'll give you a rough budget.</p>
+    <form id="budget-form">
+      <label for="trip-days">Number of days</label>
+      <input type="number" id="trip-days" name="trip-days" min="1" max="30" value="5">
+      <label for="travel-style">Travel style</label>
+      <select id="travel-style" name="travel-style">
+        <option value="budget">Budget</option>
+        <option value="mid" selected>Mid-range</option>
+        <option value="luxury">Luxury</option>
+      </select>
+      <button type="submit">Estimate My Budget</button>
+      <p id="budget-output" class="widget-output" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div>&copy; KenelysDR · Tu isla, tu ritmo</div>
+  <div class="footer-links">
+    <a href="#">Instagram</a>
+    <a href="contact.html">Sources &amp; References</a>
+    <a href="contact.html">Contact</a>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

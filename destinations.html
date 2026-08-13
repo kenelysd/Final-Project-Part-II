@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Destinations | KenelysDR</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<nav>
+  <a class="logo" href="index.html">Kenelys<span>DR</span></a>
+  <ul class="navlinks">
+    <li><a href="index.html">Home</a></li>
+    <li><a class="active" href="destinations.html">Destinations</a></li>
+    <li><a href="culture.html">Culture &amp; Food</a></li>
+    <li><a href="tips.html">Travel Tips</a></li>
+    <li><a href="contact.html">Plan Your Trip</a></li>
+  </ul>
+  <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<div class="page-header">
+  <div class="eyebrow">Where to go</div>
+  <h1>Explore Our Destinations</h1>
+  <p>Four regions, four completely different trips. Here's what I think makes each one worth the flight.</p>
+</div>
+
+<section class="cards-section" style="padding-top:0;">
+  <div class="cards two-col">
+    <div class="card">
+      <img src="images/punta-cana.jpg" alt="Punta Cana coastline">
+      <div class="card-body">
+        <h3>Punta Cana</h3>
+        <p>My pick for first-timers: long white-sand beaches, turquoise water, and the widest range of resorts on the island.</p>
+      </div>
+    </div>
+    <div class="card">
+      <img src="images/santo-domingo.jpg" alt="Colonial Zone in Santo Domingo">
+      <div class="card-body">
+        <h3>Santo Domingo</h3>
+        <p>The capital, and in my opinion the most underrated stop: cobblestone streets, colonial cathedrals, and real city life.</p>
+      </div>
+    </div>
+    <div class="card">
+      <img src="images/puerto-plata.jpg" alt="Puerto Plata coast at dusk">
+      <div class="card-body">
+        <h3>Puerto Plata</h3>
+        <p>The north coast, and my choice for a quieter trip: calmer beaches, a cable car up Mount Isabel de Torres, and easy access to the Amber Coast.</p>
+      </div>
+    </div>
+    <div class="card">
+      <img src="images/samana.jpg" alt="Samaná beach">
+      <div class="card-body">
+        <h3>Samaná</h3>
+        <p>My favorite peninsula, known for humpback whale season (Jan–March), waterfalls, and beaches that see far fewer tourists.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="map-block">Map graphic: Punta Cana · Santo Domingo · Puerto Plata · Samaná</div>
+
+<!-- Destination matcher: calls matchDestination() in script.js -->
+<section class="widget-section">
+  <div class="widget-card">
+    <h3>Which Region Fits You?</h3>
+    <p class="widget-note">Pick what matters most to you on this trip and I'll point you to the region I'd choose.</p>
+    <label for="interest-select">What are you most excited for?</label>
+    <select id="interest-select" name="interest-select">
+      <option value="beaches">Relaxing on the beach</option>
+      <option value="city">City life &amp; history</option>
+      <option value="nature">Waterfalls &amp; nature</option>
+      <option value="whales">Wildlife &amp; whale watching</option>
+    </select>
+    <button type="button" id="match-btn">Find My Region</button>
+    <p id="match-output" class="widget-output" aria-live="polite"></p>
+  </div>
+</section>
+
+<footer>
+  <div>&copy; KenelysDR · Tu isla, tu ritmo</div>
+  <div class="footer-links">
+    <a href="#">Instagram</a>
+    <a href="contact.html">Sources &amp; References</a>
+    <a href="contact.html">Contact</a>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

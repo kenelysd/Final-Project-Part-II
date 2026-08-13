@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Itineraries & Contact | KenelysDR</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<nav>
+  <a class="logo" href="index.html">Kenelys<span>DR</span></a>
+  <ul class="navlinks">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="destinations.html">Destinations</a></li>
+    <li><a href="culture.html">Culture &amp; Food</a></li>
+    <li><a href="tips.html">Travel Tips</a></li>
+    <li><a class="active" href="contact.html">Plan Your Trip</a></li>
+  </ul>
+  <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<div class="page-header">
+  <div class="eyebrow">Ready to go</div>
+  <h1>Itineraries &amp; Contact</h1>
+  <p>These are the three itineraries I recommend most, depending on how much time you have, plus a way to reach me with questions.</p>
+</div>
+
+<section class="cards-section" style="padding-top:0;">
+  <div class="cards">
+    <div class="card">
+      <img src="images/itinerary-3day.jpg" alt="3-day getaway">
+      <div class="card-body">
+        <h3>3-Day Getaway</h3>
+        <p>Punta Cana beach time, one resort excursion, and a sunset catamaran ride. Built for a long weekend.</p>
+      </div>
+    </div>
+    <div class="card">
+      <img src="images/itinerary-5day.jpg" alt="5-day explorer">
+      <div class="card-body">
+        <h3>5-Day Explorer</h3>
+        <p>Two days on the coast, a day trip to Santo Domingo's Colonial Zone, and a half-day exploring local food.</p>
+      </div>
+    </div>
+    <div class="card">
+      <img src="images/itinerary-7day.jpg" alt="7-day full island tour">
+      <div class="card-body">
+        <h3>7-Day Full Island Tour</h3>
+        <p>Beaches, the capital, and the mountain towns of Jarabacoa and Constanza, with waterfalls, cooler air, and pine forest.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="split-section">
+  <div class="form-card">
+    <h3>Get in Touch</h3>
+    <form onsubmit="return validateContactForm(event);">
+      <label for="name">Name</label>
+      <input type="text" id="name" name="name">
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email">
+      <label for="message">Message</label>
+      <textarea id="message" name="message" rows="4"></textarea>
+      <button type="submit">Send Message</button>
+      <p id="form-feedback" style="margin-top:12px;font-size:.9rem;"></p>
+    </form>
+  </div>
+  <div class="sidebar-card">
+    <h3>Follow &amp; Sources</h3>
+    <ul>
+      <li>Instagram: @KenelysDR</li>
+      <li>Facebook: /KenelysDR</li>
+    </ul>
+    <h3 style="margin-top:28px;">References</h3>
+    <ul>
+      <li>Ministry of Tourism of the Dominican Republic. <em>GoDominicanRepublic.com</em>. <a href="https://www.godominicanrepublic.com/" target="_blank">godominicanrepublic.com</a></li>
+      <li>Visit Dominican Republic. <em>Official travel guide</em>. <a href="https://visitdominicanrepublic.com/" target="_blank">visitdominicanrepublic.com</a></li>
+      <li>U.S. Department of State, Bureau of Consular Affairs. <em>Dominican Republic travel advisory</em>. <a href="https://travel.state.gov/en/international-travel/travel-advisories/dominican-republic.html" target="_blank">travel.state.gov</a></li>
+      <li>Wikipedia contributors. <em>Tourism in the Dominican Republic</em>. <a href="https://en.wikipedia.org/wiki/Tourism_in_the_Dominican_Republic" target="_blank">en.wikipedia.org</a></li>
+    </ul>
+  </div>
+</section>
+
+<footer>
+  <div>&copy; KenelysDR · Tu isla, tu ritmo</div>
+  <div class="footer-links">
+    <a href="#">Instagram</a>
+    <a href="contact.html">Sources &amp; References</a>
+    <a href="contact.html">Contact</a>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
